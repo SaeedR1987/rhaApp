@@ -1,0 +1,43 @@
+Package: rhaApp
+Title: An Amazing Shiny App
+Version: 0.0.0.9000
+Authors@R: 
+    person(given = "firstname",
+           family = "lastname",
+           role = c("aut", "cre"),
+           email = "your@email.com")
+Description: What the package does (one paragraph).
+License: What license is it under?
+Imports: 
+    config,
+    DT,
+    leaflet,
+    dplyr,
+    fs,
+    glue,
+    golem,
+    htmltools,
+    htmlwidgets,
+    jsonlite,
+    phr,
+    phrshiny,
+    phrutils,
+    pkgload,
+    R6,
+    readxl,
+    rhandsontable,
+    rlang,
+    sf,
+    shiny,
+    shinyFiles,
+    shinyjs,
+    shinyWidgets,
+    sortable,
+    writexl
+Remotes:
+    impact-initiatives/public_health_resources,
+    impact-initiatives/phrutils,
+    phrshiny=impact-initiatives/phr_shiny@develop
+Encoding: UTF-8
+LazyData: true
+Config/roxygen2/version: 8.1.0
