@@ -1,0 +1,41 @@
+/*
+ * rhaApp theme. Loaded AFTER phrshiny's CSS (see app_context()$theme).
+ *
+ * 1. Re-brand by overriding design tokens (no selectors needed), e.g.:
+ *      :root { --phr-primary: #1B5E9A; --phr-primary-dark: #134670; }
+ *    rhaApp overrides the palette below (primary Pantone 299 C, #009FE3).
+ *
+ * 2. Style rhaApp-only elements below. Prefix classes with `iphra-`, never
+ *    `phr-`, and avoid !important (load order is enough).
+ */
+:root {
+  /* Primary: Pantone 299 C (RGB 0-159-227) */
+  --phr-primary: #009FE3;
+  --phr-primary-dark: #007FB6;
+  --phr-primary-soft: #66C5EE;
+  --phr-primary-tint: #E5F5FC;
+
+  /* Secondary (layout highlights/titles): deep blue complementing the primary */
+  --phr-secondary: #00537A;
+  --phr-secondary-dark: #003F5C;
+  --phr-secondary-tint: #E0EEF5;
+
+  /* Text: Neutral Black C (K100) for headings, softened black for body */
+  --phr-heading: #000000;
+  --phr-body: #333333;
+  --phr-muted: #6B6B6B;
+
+  /* Neutrals from the white / K20 grey scale */
+  --phr-surface: #F5F5F5;
+  --phr-border: #E0E0E0;
+  --phr-border-strong: #CCCCCC;
+
+  --phr-info: #007FB6;
+  --phr-info-bg: #E5F5FC;
+}
+
+/* Gradient scale bar: white (K0) -> light grey (K20) -> 100% cyan (C100) */
+.iphra-gradient-bar {
+  height: 6px;
+  background: linear-gradient(90deg, #FFFFFF 0%, #CCCCCC 50%, #009FE3 100%);
+}
