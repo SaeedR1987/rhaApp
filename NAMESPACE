@@ -2,7 +2,6 @@
 
 export(run_app)
 import(shiny)
-importFrom(R6,R6Class)
 importFrom(golem,
   activate_js,
   add_resource_path,
