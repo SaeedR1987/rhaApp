@@ -82,8 +82,8 @@
 #                      mapping()`.
 app_context <- function() {
   list(
-    file_ext = "iphra",
-    file_version = "2.0.0",
+    file_ext = "rha",
+    file_version = "1.0.0",
     theme = list(
       css = "www/css/app-theme.css",  # app-specific styling, loaded after phrshiny's
       vars = list()                   # token overrides, e.g. list(primary = "#1B5E9A")
@@ -106,15 +106,15 @@ app_context <- function() {
     ),
     app_package = "rhaApp",
     app_label = "rhaApp",
-    project_name = "IPHRA",
-    title = "Integrated Public Health Rapid Assessment (IPHRA) App",
-    log_prefix = "iphra_logs_",
-    about_title = "About IPHRA",
+    project_name = "RHA",
+    title = "Integrated Public Health Rapid Assessment (RHA) App",
+    log_prefix = "rha_logs_",
+    about_title = "About RHA",
     about = function() {
       shiny::tagList(
-        shiny::h3("IPHRA - Integrated Public Health Risk Assessment"),
+        shiny::h3("RHA - Rapid Health Assessment"),
         shiny::p(phrutils::phr_txt("Version: 0.0.0.9000")),
-        shiny::p(phrutils::phr_txt("A Shiny application for conducting Integrated Public Health Risk Assessments.")),
+        shiny::p(phrutils::phr_txt("A Shiny application for conducting Rapid Health Assessments.")),
         shiny::hr(),
         shiny::p(shiny::tags$strong(phrutils::phr_txt("Author:")), " Saeed Rahman"),
         shiny::p(shiny::tags$strong(phrutils::phr_txt("License:")), " CC BY 4.0"),
@@ -123,18 +123,6 @@ app_context <- function() {
       )
     },
     settings = function() list(),
-    livelihoods = list(
-      default_mapping = data.frame(
-        variable = c(
-          "fsl_lcsi_stress1", "fsl_lcsi_stress2", "fsl_lcsi_stress3", "fsl_lcsi_stress4",
-          "fsl_lcsi_crisis1", "fsl_lcsi_crisis2", "fsl_lcsi_crisis3",
-          "fsl_lcsi_emergency1", "fsl_lcsi_emergency2", "fsl_lcsi_emergency3"
-        ),
-        category = "none",
-        stringsAsFactors = FALSE
-      ),
-      categories = c("livestock", "agriculture", "child-related", "asset-selling", "none")
-    ),
     new_protocol = function() app_new_protocol()
   )
 }
@@ -150,7 +138,7 @@ app_context <- function() {
 # modules look up by name.
 app_new_protocol <- function() {
   phr::SurveyProtocol$new(
-    assessment_title = "IPHRA",
+    assessment_title = "RHA",
     country_name = "TBD",
     month_year = "2026-01-01"
   )

@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1380" viewBox="0 0 1800 1380"><title>Rapid Health Assessment — Socio-ecological framework</title>
+<rect x="0" y="0" width="1800" height="1380" rx="0" fill="#ffffff" stroke="none" stroke-width="2" />
+<text x="45" y="53" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#243b48" text-anchor="start">Rapid Health Assessment | Conceptual Framework</text>
+<text x="45" y="86" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#243b48" text-anchor="start">H3 health modules  •  assessment pillars  •  socio-ecological lens</text>
+<rect x="45" y="110" width="1710" height="132" rx="16" fill="#f1f4f5" stroke="#d5dfe1" stroke-width="2" />
+<text x="65" y="137" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#243b48" text-anchor="start">HEALTH MODULES</text>
+<rect x="65" y="149" width="410" height="35" rx="6" fill="white" stroke="#d5dfe1" stroke-width="1" /><text x="77" y="172" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#243b48">00  Foundations of Care</text><rect x="485" y="149" width="410" height="35" rx="6" fill="white" stroke="#d5dfe1" stroke-width="1" /><text x="497" y="172" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#243b48">01  Sexual and Reproductive Health</text><rect x="905" y="149" width="410" height="35" rx="6" fill="white" stroke="#d5dfe1" stroke-width="1" /><text x="917" y="172" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#243b48">02  Violence and Injury</text><rect x="1325" y="149" width="410" height="35" rx="6" fill="white" stroke="#d5dfe1" stroke-width="1" /><text x="1337" y="172" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#243b48">03  Non-Communicable Diseases</text><rect x="65" y="189" width="410" height="35" rx="6" fill="white" stroke="#d5dfe1" stroke-width="1" /><text x="77" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#243b48">04  Mental Health</text><rect x="485" y="189" width="410" height="35" rx="6" fill="white" stroke="#d5dfe1" stroke-width="1" /><text x="497" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#243b48">05  Communicable Diseases</text><rect x="905" y="189" width="410" height="35" rx="6" fill="white" stroke="#d5dfe1" stroke-width="1" /><text x="917" y="212" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#243b48">06  Rehabilitation and Palliative Care</text><rect x="45" y="265" width="1090" height="1040" rx="28" fill="#edf5ef" stroke="#83a99a" stroke-width="2" />
+<rect x="1210" y="265" width="545" height="1040" rx="28" fill="#eef1f7" stroke="#9baec9" stroke-width="2" />
+<text x="70" y="303" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#376c59" text-anchor="start">COMMUNITY ENVIRONMENT</text>
+<text x="1235" y="303" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#49658b" text-anchor="start">HEALTH FACILITY</text>
+<rect x="110" y="380" width="112" height="75" rx="3" fill="#fff9eb" stroke="#a48b62" stroke-width="2" />
+<path d="M98 384 L166 333 L234 384 Z" fill="#b99a70" stroke="#a48b62" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="154" y="415" width="25" height="40" rx="2" fill="#c6b28d" stroke="none" stroke-width="2" />
+<rect x="123" y="399" width="22" height="20" rx="2" fill="#d9e8e5" stroke="#a48b62" stroke-width="2" />
+<rect x="260" y="365" width="112" height="75" rx="3" fill="#fff9eb" stroke="#a48b62" stroke-width="2" />
+<path d="M248 369 L316 318 L384 369 Z" fill="#b99a70" stroke="#a48b62" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="304" y="400" width="25" height="40" rx="2" fill="#c6b28d" stroke="none" stroke-width="2" />
+<rect x="273" y="384" width="22" height="20" rx="2" fill="#d9e8e5" stroke="#a48b62" stroke-width="2" />
+<rect x="410" y="390" width="112" height="75" rx="3" fill="#fff9eb" stroke="#a48b62" stroke-width="2" />
+<path d="M398 394 L466 343 L534 394 Z" fill="#b99a70" stroke="#a48b62" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="454" y="425" width="25" height="40" rx="2" fill="#c6b28d" stroke="none" stroke-width="2" />
+<rect x="423" y="409" width="22" height="20" rx="2" fill="#d9e8e5" stroke="#a48b62" stroke-width="2" />
+<g transform="translate(570 415) scale(1)">
+<circle cx="0" cy="-38" r="12" fill="#507f73" />
+<path d="M -17 -19 Q 0 -30 17 -19 L 22 13 L 10 13 L 10 46 L -10 46 L -10 13 L -22 13 Z" fill="#507f73" stroke="#507f73" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(620 425) scale(0.8)">
+<circle cx="0" cy="-38" r="12" fill="#8c7058" />
+<path d="M -17 -19 Q 0 -30 17 -19 L 22 13 L 10 13 L 10 46 L -10 46 L -10 13 L -22 13 Z" fill="#8c7058" stroke="#8c7058" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(665 410) scale(1.1)">
+<circle cx="0" cy="-38" r="12" fill="#507f73" />
+<path d="M -17 -19 Q 0 -30 17 -19 L 22 13 L 10 13 L 10 46 L -10 46 L -10 13 L -22 13 Z" fill="#507f73" stroke="#507f73" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(735 420) scale(0.9)">
+<circle cx="0" cy="-38" r="12" fill="#718aab" />
+<path d="M -17 -19 Q 0 -30 17 -19 L 22 13 L 10 13 L 10 46 L -10 46 L -10 13 L -22 13 Z" fill="#718aab" stroke="#718aab" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(785 430) scale(0.7)">
+<circle cx="0" cy="-38" r="12" fill="#8c7058" />
+<path d="M -17 -19 Q 0 -30 17 -19 L 22 13 L 10 13 L 10 46 L -10 46 L -10 13 L -22 13 Z" fill="#8c7058" stroke="#8c7058" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<path d="M 865 452 Q 940 420 1015 452 L 1120 452" fill="none" stroke="#a6b8a8" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1350" y="350" width="265" height="108" rx="5" fill="#fff" stroke="#7890af" stroke-width="2" />
+<rect x="1443" y="322" width="80" height="136" rx="4" fill="#fff" stroke="#7890af" stroke-width="2" />
+<rect x="1466" y="408" width="34" height="50" rx="2" fill="#a7bad0" stroke="none" stroke-width="2" />
+<rect x="1476" y="340" width="14" height="40" rx="0" fill="#b65d60" stroke="none" stroke-width="2" />
+<rect x="1463" y="353" width="40" height="14" rx="0" fill="#b65d60" stroke="none" stroke-width="2" />
+<rect x="1370" y="375" width="23" height="24" rx="2" fill="#d8e5ef" stroke="#7890af" stroke-width="2" />
+<rect x="1410" y="375" width="23" height="24" rx="2" fill="#d8e5ef" stroke="#7890af" stroke-width="2" />
+<rect x="1540" y="375" width="23" height="24" rx="2" fill="#d8e5ef" stroke="#7890af" stroke-width="2" />
+<rect x="1580" y="375" width="23" height="24" rx="2" fill="#d8e5ef" stroke="#7890af" stroke-width="2" />
+<path d="M 1110 420 L 1230 420 M 1110 420 l 14 -10 M 1110 420 l 14 10 M 1230 420 l -14 -10 M 1230 420 l -14 10" fill="none" stroke="#607b85" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1170" y="395" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#243b48" text-anchor="middle">Care interface</text>
+<rect x="65" y="478" width="670" height="800" rx="20" fill="#f8fbf9" stroke="#9ab9a8" stroke-width="2" />
+<text x="83" y="508" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#376c59" text-anchor="start">HOUSEHOLD &amp; INDIVIDUAL</text>
+<rect x="80" y="525" width="310" height="735" rx="15" fill="#f4ede1" stroke="#c6ad87" stroke-width="2" />
+<text x="95" y="553" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#88683f" text-anchor="start">Household</text>
+<rect x="94" y="570" width="282" height="94" rx="10" fill="white" stroke="#a08255" stroke-width="2" />
+<text x="107" y="593" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#a08255" text-anchor="start">Accessibility</text>
+<rect x="101" y="604" width="268" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="113" y="624" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Financial Access</text>
+<text x="113" y="642" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.02.01 · 00–06</text>
+<rect x="94" y="673" width="282" height="94" rx="10" fill="white" stroke="#a08255" stroke-width="2" />
+<text x="107" y="696" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#a08255" text-anchor="start">People-Centered</text>
+<rect x="101" y="707" width="268" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="113" y="727" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#243b48" text-anchor="start">Perceived Humanitarian Needs</text>
+<text x="113" y="745" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.06.03 · 00–06</text>
+<rect x="94" y="776" width="282" height="94" rx="10" fill="white" stroke="#a08255" stroke-width="2" />
+<text x="107" y="799" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#a08255" text-anchor="start">Acceptability</text>
+<rect x="101" y="810" width="268" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="113" y="830" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Social Access</text>
+<text x="113" y="848" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.07.02 · 00–06</text>
+<rect x="405" y="525" width="315" height="735" rx="15" fill="#e8f1f8" stroke="#91b1c9" stroke-width="2" />
+<text x="420" y="553" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#547fa0" text-anchor="start">Individual</text>
+<rect x="419" y="570" width="287" height="94" rx="10" fill="white" stroke="#547fa0" stroke-width="2" />
+<text x="432" y="593" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#547fa0" text-anchor="start">Accessibility</text>
+<rect x="426" y="604" width="273" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="438" y="624" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Contact Coverage</text>
+<text x="438" y="642" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.02.03 · 00–06</text>
+<rect x="419" y="673" width="287" height="204" rx="10" fill="white" stroke="#547fa0" stroke-width="2" />
+<text x="432" y="696" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#547fa0" text-anchor="start">People-Centered</text>
+<rect x="426" y="707" width="273" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="438" y="727" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Perceived Health Needs</text>
+<text x="438" y="745" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.06.01 · 00–06</text>
+<rect x="426" y="762" width="273" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="438" y="782" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Satisfaction</text>
+<text x="438" y="800" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.06.04 · 00–06</text>
+<rect x="426" y="817" width="273" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="438" y="837" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Preferences</text>
+<text x="438" y="855" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.06.05 · 00–06</text>
+<rect x="419" y="886" width="287" height="94" rx="10" fill="white" stroke="#547fa0" stroke-width="2" />
+<text x="432" y="909" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#547fa0" text-anchor="start">Acceptability</text>
+<rect x="426" y="920" width="273" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="438" y="940" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Perceived Quality</text>
+<text x="438" y="958" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.07.01 · 00–06</text>
+<text x="755" y="508" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#376c59" text-anchor="start">Wider community</text>
+<rect x="750" y="525" width="365" height="149" rx="10" fill="white" stroke="#54866d" stroke-width="2" />
+<text x="763" y="548" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#54866d" text-anchor="start">Accessibility</text>
+<rect x="757" y="559" width="351" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="769" y="579" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#243b48" text-anchor="start">Organizational and Informational Access</text>
+<text x="769" y="597" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.02.02 · 00–06</text>
+<rect x="757" y="614" width="351" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="769" y="634" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Geographic Access</text>
+<text x="769" y="652" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.02.04 · 00–06</text>
+<rect x="750" y="683" width="365" height="94" rx="10" fill="white" stroke="#54866d" stroke-width="2" />
+<text x="763" y="706" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#54866d" text-anchor="start">Timeliness</text>
+<rect x="757" y="717" width="351" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="769" y="737" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Distance</text>
+<text x="769" y="755" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.03.01 · 00–06</text>
+<rect x="750" y="786" width="365" height="204" rx="10" fill="white" stroke="#54866d" stroke-width="2" />
+<text x="763" y="809" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#54866d" text-anchor="start">Equity</text>
+<rect x="757" y="820" width="351" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="769" y="840" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Conflict Sensitivity</text>
+<text x="769" y="858" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.05.01 · 00–06</text>
+<rect x="757" y="875" width="351" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="769" y="895" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Communication</text>
+<text x="769" y="913" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.05.02 · 00–06</text>
+<rect x="757" y="930" width="351" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="769" y="950" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Equitable Access</text>
+<text x="769" y="968" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.05.03 · 00–06</text>
+<rect x="750" y="999" width="365" height="94" rx="10" fill="white" stroke="#54866d" stroke-width="2" />
+<text x="763" y="1022" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#54866d" text-anchor="start">Acceptability</text>
+<rect x="757" y="1033" width="351" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="769" y="1053" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Cultural Norms</text>
+<text x="769" y="1071" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.07.03 · 00–06</text>
+<rect x="1230" y="478" width="505" height="314" rx="10" fill="white" stroke="#617da5" stroke-width="2" />
+<text x="1243" y="501" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#617da5" text-anchor="start">Availability</text>
+<rect x="1237" y="512" width="491" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="1249" y="532" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Infrastructure</text>
+<text x="1249" y="550" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.01.01 · 00–06</text>
+<rect x="1237" y="567" width="491" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="1249" y="587" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Staffing</text>
+<text x="1249" y="605" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.01.02 · 00–06</text>
+<rect x="1237" y="622" width="491" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="1249" y="642" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Drugs and Supplies</text>
+<text x="1249" y="660" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.01.03 · 00–06</text>
+<rect x="1237" y="677" width="491" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="1249" y="697" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Equipment</text>
+<text x="1249" y="715" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.01.04 · 00–06</text>
+<rect x="1237" y="732" width="491" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="1249" y="752" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Services</text>
+<text x="1249" y="770" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.01.05 · 00–06</text>
+<rect x="1230" y="801" width="505" height="94" rx="10" fill="white" stroke="#617da5" stroke-width="2" />
+<text x="1243" y="824" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#617da5" text-anchor="start">Timeliness</text>
+<rect x="1237" y="835" width="491" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="1249" y="855" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Referrals</text>
+<text x="1249" y="873" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.03.02 · 00–06</text>
+<rect x="1230" y="904" width="505" height="204" rx="10" fill="white" stroke="#617da5" stroke-width="2" />
+<text x="1243" y="927" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#617da5" text-anchor="start">Safety</text>
+<rect x="1237" y="938" width="491" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="1249" y="958" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Safety and Security</text>
+<text x="1249" y="976" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.04.01 · 00–06</text>
+<rect x="1237" y="993" width="491" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="1249" y="1013" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">IPC</text>
+<text x="1249" y="1031" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.04.02 · 00–06</text>
+<rect x="1237" y="1048" width="491" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="1249" y="1068" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">WASH</text>
+<text x="1249" y="1086" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.04.03 · 00–06</text>
+<rect x="1230" y="1117" width="505" height="94" rx="10" fill="white" stroke="#617da5" stroke-width="2" />
+<text x="1243" y="1140" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#617da5" text-anchor="start">People-Centered</text>
+<rect x="1237" y="1151" width="491" height="49" rx="4" fill="white" stroke="#b5c1c6" stroke-width="1" /><text x="1249" y="1171" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#243b48" text-anchor="start">Feedback and Complaints Mechanisms</text>
+<text x="1249" y="1189" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#52616c" text-anchor="start">MM.06.02 · 00–06</text>
+<text x="250" y="1348" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#243b48">Key:</text><rect x="320" y="1329" width="23" height="23" rx="0" fill="white" stroke="black" stroke-width="1" /><text x="354" y="1347" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#243b48">Not Selected</text><rect x="575" y="1329" width="23" height="23" rx="0" fill="#90EE90" stroke="black" stroke-width="1" /><text x="609" y="1347" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#243b48">Primary Collection</text><rect x="875" y="1329" width="23" height="23" rx="0" fill="#ADD8E6" stroke="black" stroke-width="1" /><text x="909" y="1347" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#243b48">Secondary Data</text><rect x="1165" y="1329" width="23" height="23" rx="0" fill="#DDA0DD" stroke="black" stroke-width="1" /><text x="1199" y="1347" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#243b48">Primary and Secondary</text></svg>
