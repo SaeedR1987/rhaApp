@@ -102,12 +102,12 @@ app_context <- function() {
     api_init_checks = list(
       list(package = "phr", class = "SurveyProtocol",
            args = c("assessment_title", "country_name", "month_year",
-                    "framework_type", "reference_doc_filename"))
+                    "framework_type", "reference_doc_filename"))  # RHAProtocol relies on these
     ),
     app_package = "rhaApp",
     app_label = "rhaApp",
     project_name = "RHA",
-    title = "Integrated Public Health Rapid Assessment (RHA) App",
+    title = "Rapid Health Assessment (RHA)",
     log_prefix = "rha_logs_",
     about_title = "About RHA",
     about = function() {
@@ -132,12 +132,12 @@ app_context <- function() {
 # SECTION 2 -- Protocol
 # ==============================================================================
 # The protocol is the central phr object of a session (metadata, framework,
-# tools, sampling). This app uses `phr::SurveyProtocol` directly; to customize
-# it, subclass it in a new R/class_*.R file and change this factory. It is
-# registered under the session module key "protocol", which the phrshiny
+# tools, sampling). This app uses `RHAProtocol` (R/class_rha_protocol.R), a
+# `phr::SurveyProtocol` subclass whose framework defaults to `RHAFramework`.
+# It is registered under the session module key "protocol", which the phrshiny
 # modules look up by name.
 app_new_protocol <- function() {
-  phr::SurveyProtocol$new(
+  RHAProtocol$new(
     assessment_title = "RHA",
     country_name = "TBD",
     month_year = "2026-01-01"
@@ -167,39 +167,22 @@ app_new_protocol <- function() {
 # protocol knows about.
 app_tool_definitions <- function() {
   list(
-    list(name = "tool_household_iphra_v2",                     label = "Household",                       code = "household"),
-    list(name = "tool_kii_community_iphra_v2",                 label = "Community KII",                   code = "kii_community"),
-    list(name = "tool_obs_community_iphra_v2",                 label = "Community Observation",           code = "obs_community"),
-    list(name = "tool_kii_fsl_service_provider_iphra_v2",      label = "FSL Service Provider KII",        code = "kii_fsl"),
-    list(name = "tool_kii_markets_iphra_v2",                   label = "Markets KII",                     code = "kii_markets"),
-    list(name = "tool_obs_crop_livestock_iphra_v1",            label = "Crop & Livestock Observation",    code = "obs_crop_livestock"),
-    list(name = "tool_kii_health_service_provider_iphra_v2",   label = "Health Service Provider KII",     code = "kii_health"),
-    list(name = "tool_obs_health_facility_iphra_v2",           label = "Health Facility Observation",     code = "obs_health"),
-    list(name = "tool_kii_nutrition_service_provider_iphra_v2",label = "Nutrition Service Provider KII",  code = "kii_nutrition"),
-    list(name = "tool_kii_wash_service_provider_iphra_v2",     label = "WASH Service Provider KII",       code = "kii_wash"),
-    list(name = "tool_obs_water_point_iphra_v2",               label = "Water Point Observation",         code = "obs_water_point"),
-    list(name = "tool_obs_latrine_iphra_v2",                   label = "Latrine Observation",             code = "obs_latrine")
+    list(name = "tool_household_rha_v2",                     label = "Household",                   code = "household"),
+    list(name = "tool_kii_community_rha_v1",                 label = "Community KII",               code = "kii_community"),
+    list(name = "tool_kii_health_service_provider_rha_v1",   label = "Health Service Provider KII", code = "kii_health"),
+    list(name = "tool_obs_health_facility_rha_v1",           label = "Health Facility Observation", code = "obs_health")
   )
 }
 
 app_tool_picker_specs <- function() {
   s <- function(id, role, present, bank, tab) list(id = id, role = role, present_field = present, bank_tool = bank, tab_label = tab)
   list(
-    s("tools_household", "tool_household_iphra_v2", ".tool_household_iphra", "household", "Household Survey"),
-    s("tools_community_kii", "tool_kii_community_iphra_v2", ".tool_community_kii", "kii_community", "Community Key Informant"),
-    s("tools_community_obs", "tool_obs_community_iphra_v2", ".tool_community_observation", "obs_community", "Community Observation"),
-    s("tools_fsl_kii", "tool_kii_fsl_service_provider_iphra_v2", ".tool_fsl_provider_kii", "kii_fsl_provider", "FSL Provider Key Informant"),
-    s("tools_market_vendor_kii", "tool_kii_markets_iphra_v2", ".tool_market_kii", "kii_market", "Market Vendor Key Informant"),
-    s("tools_crop_livestock_obs", "tool_obs_crop_livestock_iphra_v1", ".tool_crops_livestock_observation", "obs_crop_livelihood", "Crop and Livestock Observation"),
-    s("tools_health_kii", "tool_kii_health_service_provider_iphra_v2", ".tool_health_facility_kii", "kii_health_facility", "Health Facility Key Informant"),
-    s("tools_health_obs", "tool_obs_health_facility_iphra_v2", ".tool_health_facility_observation", "obs_health_facility", "Health Facility Observation"),
-    s("tools_nutrition_kii", "tool_kii_nutrition_service_provider_iphra_v2", ".tool_nutrition_facility_kii", "kii_nut_facility", "Nutrition Facility Key Informant"),
-    s("tools_wash_kii", "tool_kii_wash_service_provider_iphra_v2", ".tool_wash_provider_kii", "kii_wash_provider", "WASH Provider Key Informant"),
-    s("tools_water_point_obs", "tool_obs_water_point_iphra_v2", ".tool_water_point_observation", "obs_water_point", "Water Point Observation"),
-    s("tools_latrine_obs", "tool_obs_latrine_iphra_v2", ".tool_latrine_observation", "obs_latrine", "Latrine Observation")
+    s("tools_household", "tool_household_rha_v2", ".tool_household_rha", "Household Tool", "Household Survey"),
+    s("tools_community_kii", "tool_kii_community_rha_v1", ".tool_community_kii", "Community KII", "Community Key Informant"),
+    s("tools_health_kii", "tool_kii_health_service_provider_rha_v1", ".tool_health_facility_kii", "Facility KII", "Health Facility Key Informant"),
+    s("tools_health_obs", "tool_obs_health_facility_rha_v1", ".tool_health_facility_observation", "Facility Observation", "Health Facility Observation")
   )
 }
-
 
 # ==============================================================================
 # SECTION 4 -- Tool contextualization (editors for the household tool)
@@ -247,10 +230,7 @@ app_barrier_specs <- function() {
         "Availability", "Geographic and Physical Access", "Financial Access",
         "Organizational and Information Access", "Acceptability"
       )
-    ),
-    fsl = list(title = "FSL Barriers", code = "11401", domains = access),
-    market = list(title = "Market Barriers", code = "13101", domains = access),
-    purchase = list(title = "Purchase Barriers", code = "13104", domains = access)
+    )
   )
 }
 
@@ -294,7 +274,7 @@ app_tools_editors_config <- function() {
     sectoral_specs = sectoral,
     barrier_specs = app_barrier_specs(),
     vaccination_specs = app_vaccination_specs(),
-    is_household = function(tool) inherits(tool, "HouseholdTool")
+    is_household = function(tool) inherits(tool, c("HouseholdTool", "RHAHouseholdTool"))
   )
 }
 
@@ -331,7 +311,7 @@ app_data_config <- function() {
 
   groups <- c(
     list(list(
-      id = "tool_household_iphra_v2", title = "Household", shared_file = TRUE,
+      id = "tool_household_rha_v2", title = "Household", shared_file = TRUE,
       slots = list(
         hh_slot("household", "Household data", "HouseholdData", FALSE, "household|hh|main"),
         hh_slot("individual", "Individual / roster data", "IndividualData", TRUE, "roster|individual|member|person"),

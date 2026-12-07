@@ -116,7 +116,7 @@ app_ui <- function(request) {
     # Top header: brand and global controls
     tags$header(
       class = "phr-header",
-      tags$img(src = "www/img/iphra_logo.png", alt = "IPHRA", class = "phr-header__logo"),
+      tags$img(src = "www/img/Global_Health_Cluster.png", alt = "Global Health Cluster", class = "phr-header__logo"),
       textOutput("app_title", container = tags$h1, inline = FALSE) |>
         htmltools::tagAppendAttributes(class = "phr-header__title"),
       div(
@@ -146,7 +146,7 @@ app_ui <- function(request) {
       phrshiny::phr_workflow_sidebar_ui(app_workflow(), label = "Assessment steps"),
       div(class = "phr-workspace",
     fluidPage(
-      tags$head(tags$title("IPHRA")),
+      tags$head(tags$title("Rapid Health Assessment (RHA)")),
       uiOutput("phr_guidance"),
 
       navbarPage(
@@ -915,7 +915,7 @@ iphra_menu_ui <- function(lang = "en") {
                                              id = "about_btn",
                                              onclick = "Shiny.setInputValue('about_btn', Date.now());",
                                              tags$span(class = "glyphicon glyphicon-info-sign"),
-                                             " ", phrutils::phr_txt("About IPHRA", lang = lang)
+                                             " ", phrutils::phr_txt("About RHA", lang = lang)
                                            )
                                          )
                                  )

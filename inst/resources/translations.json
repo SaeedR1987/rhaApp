@@ -1,4 +1,4 @@
-{
+﻿{
   "en": {
     "new_project": "New Project",
     "open_project": "Open Project",
@@ -47,8 +47,8 @@
     "keyboard_shortcuts": "Keyboard Shortcuts",
     "report_an_issue": "Report an Issue",
     "check_for_updates": "Check for Updates",
-    "about_iphra": "About IPHRA",
-    "integrated_public_health_rapid_assessment_iphra_app": "Integrated Public Health Rapid Assessment (IPHRA) App",
+    "about_iphra": "About RHA",
+    "integrated_public_health_rapid_assessment_iphra_app": "Rapid Health Assessment (RHA)",
     "goals_and_objectives": "Goals and Objectives",
     "tool_design": "Tool Design",
     "data_import": "Data Import",
