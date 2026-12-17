@@ -61,16 +61,12 @@ RHAProtocol <- R6::R6Class(
     #' @param country_name Character. Country where the assessment takes place.
     #' @param month_year Character. Month and year of data collection.
     #' @param sampling_frame Optional data frame for the sampling frame.
-    #' @param reference_doc_filename Optional document template filename/path.
-    #' @param reference_ppt_filename Optional PowerPoint template filename/path.
     #' @return A new RHAProtocol object.
     initialize = function(
       assessment_title = NULL,
       country_name = NULL,
       month_year = NULL,
-      sampling_frame = NULL,
-      reference_doc_filename = NULL,
-      reference_ppt_filename = NULL
+      sampling_frame = NULL
     ) {
       origin <- "RHAProtocol$initialize"
       super$initialize(
@@ -78,9 +74,7 @@ RHAProtocol <- R6::R6Class(
         country_name = country_name,
         month_year = month_year,
         framework_type = "none",
-        sampling_frame = sampling_frame,
-        reference_doc_filename = reference_doc_filename,
-        reference_ppt_filename = reference_ppt_filename
+        sampling_frame = sampling_frame
       )
 
       result <- private$..phr_try_step(

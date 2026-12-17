@@ -49,7 +49,6 @@ arguments override the defaults.
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="filter_survey_by_indicator"><a href='../../phr/html/Tool.html#method-Tool-filter_survey_by_indicator'><code>phr::Tool$filter_survey_by_indicator()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_choice_list_names"><a href='../../phr/html/Tool.html#method-Tool-get_choice_list_names'><code>phr::Tool$get_choice_list_names()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_choices_for_list"><a href='../../phr/html/Tool.html#method-Tool-get_choices_for_list'><code>phr::Tool$get_choices_for_list()</code></a></span></li>
-  <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_summary_survey_length"><a href='../../phr/html/Tool.html#method-Tool-get_summary_survey_length'><code>phr::Tool$get_summary_survey_length()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="update_choice_list"><a href='../../phr/html/Tool.html#method-Tool-update_choice_list'><code>phr::Tool$update_choice_list()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="update_settings"><a href='../../phr/html/Tool.html#method-Tool-update_settings'><code>phr::Tool$update_settings()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="validate"><a href='../../phr/html/Tool.html#method-Tool-validate'><code>phr::Tool$validate()</code></a></span></li>
@@ -113,7 +112,6 @@ arguments override the defaults.
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="filter_survey_by_indicator"><a href='../../phr/html/Tool.html#method-Tool-filter_survey_by_indicator'><code>phr::Tool$filter_survey_by_indicator()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_choice_list_names"><a href='../../phr/html/Tool.html#method-Tool-get_choice_list_names'><code>phr::Tool$get_choice_list_names()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_choices_for_list"><a href='../../phr/html/Tool.html#method-Tool-get_choices_for_list'><code>phr::Tool$get_choices_for_list()</code></a></span></li>
-  <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_summary_survey_length"><a href='../../phr/html/Tool.html#method-Tool-get_summary_survey_length'><code>phr::Tool$get_summary_survey_length()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="update_choice_list"><a href='../../phr/html/Tool.html#method-Tool-update_choice_list'><code>phr::Tool$update_choice_list()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="update_settings"><a href='../../phr/html/Tool.html#method-Tool-update_settings'><code>phr::Tool$update_settings()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="validate"><a href='../../phr/html/Tool.html#method-Tool-validate'><code>phr::Tool$validate()</code></a></span></li>
@@ -177,7 +175,6 @@ arguments override the defaults.
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="filter_survey_by_indicator"><a href='../../phr/html/Tool.html#method-Tool-filter_survey_by_indicator'><code>phr::Tool$filter_survey_by_indicator()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_choice_list_names"><a href='../../phr/html/Tool.html#method-Tool-get_choice_list_names'><code>phr::Tool$get_choice_list_names()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_choices_for_list"><a href='../../phr/html/Tool.html#method-Tool-get_choices_for_list'><code>phr::Tool$get_choices_for_list()</code></a></span></li>
-  <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_summary_survey_length"><a href='../../phr/html/Tool.html#method-Tool-get_summary_survey_length'><code>phr::Tool$get_summary_survey_length()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="update_choice_list"><a href='../../phr/html/Tool.html#method-Tool-update_choice_list'><code>phr::Tool$update_choice_list()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="update_settings"><a href='../../phr/html/Tool.html#method-Tool-update_settings'><code>phr::Tool$update_settings()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="validate"><a href='../../phr/html/Tool.html#method-Tool-validate'><code>phr::Tool$validate()</code></a></span></li>
@@ -241,7 +238,6 @@ arguments override the defaults.
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="filter_survey_by_indicator"><a href='../../phr/html/Tool.html#method-Tool-filter_survey_by_indicator'><code>phr::Tool$filter_survey_by_indicator()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_choice_list_names"><a href='../../phr/html/Tool.html#method-Tool-get_choice_list_names'><code>phr::Tool$get_choice_list_names()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_choices_for_list"><a href='../../phr/html/Tool.html#method-Tool-get_choices_for_list'><code>phr::Tool$get_choices_for_list()</code></a></span></li>
-  <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="get_summary_survey_length"><a href='../../phr/html/Tool.html#method-Tool-get_summary_survey_length'><code>phr::Tool$get_summary_survey_length()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="update_choice_list"><a href='../../phr/html/Tool.html#method-Tool-update_choice_list'><code>phr::Tool$update_choice_list()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="update_settings"><a href='../../phr/html/Tool.html#method-Tool-update_settings'><code>phr::Tool$update_settings()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Tool" data-id="validate"><a href='../../phr/html/Tool.html#method-Tool-validate'><code>phr::Tool$validate()</code></a></span></li>

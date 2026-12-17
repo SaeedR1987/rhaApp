@@ -102,7 +102,7 @@ app_context <- function() {
     api_init_checks = list(
       list(package = "phr", class = "SurveyProtocol",
            args = c("assessment_title", "country_name", "month_year",
-                    "framework_type", "reference_doc_filename"))  # RHAProtocol relies on these
+                    "framework_type"))
     ),
     app_package = "rhaApp",
     app_label = "rhaApp",
@@ -123,7 +123,8 @@ app_context <- function() {
       )
     },
     settings = function() list(),
-    new_protocol = function() app_new_protocol()
+    new_protocol = function() app_new_protocol(),
+    new_report = function(protocol = NULL) RHAReport$new(protocol = protocol)
   )
 }
 
@@ -816,7 +817,7 @@ app_workflow <- function() {
            "Combine quantitative and qualitative findings.",
            "glyphicon-th-large", placeholder = TRUE),
       step("reporting", "Reporting", "Prepare and export assessment reports.",
-           "glyphicon-file", placeholder = TRUE)
+           "glyphicon-file")
     ),
     sidebar = list(
       list(value = "goals"), list(value = "tools"), list(value = "planning"),

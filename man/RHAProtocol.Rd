@@ -41,7 +41,6 @@ The protocol's \code{framework} defaults to an \code{\link{RHAFramework}}
   <li><span class="pkg-link" data-pkg="phr" data-topic="Asset" data-id="set"><a href='../../phr/html/Asset.html#method-Asset-set'><code>phr::Asset$set()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Asset" data-id="sync_state"><a href='../../phr/html/Asset.html#method-Asset-sync_state'><code>phr::Asset$sync_state()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Document" data-id="generate_quarto_doc"><a href='../../phr/html/Document.html#method-Document-generate_quarto_doc'><code>phr::Document$generate_quarto_doc()</code></a></span></li>
-  <li><span class="pkg-link" data-pkg="phr" data-topic="Document" data-id="generate_quarto_ppt"><a href='../../phr/html/Document.html#method-Document-generate_quarto_ppt'><code>phr::Document$generate_quarto_ppt()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Protocol" data-id="get_dap_table"><a href='../../phr/html/Protocol.html#method-Protocol-get_dap_table'><code>phr::Protocol$get_dap_table()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Protocol" data-id="get_issues"><a href='../../phr/html/Protocol.html#method-Protocol-get_issues'><code>phr::Protocol$get_issues()</code></a></span></li>
   <li><span class="pkg-link" data-pkg="phr" data-topic="Protocol" data-id="get_tool_names"><a href='../../phr/html/Protocol.html#method-Protocol-get_tool_names'><code>phr::Protocol$get_tool_names()</code></a></span></li>
@@ -105,9 +104,7 @@ The protocol's \code{framework} defaults to an \code{\link{RHAFramework}}
   assessment_title = NULL,
   country_name = NULL,
   month_year = NULL,
-  sampling_frame = NULL,
-  reference_doc_filename = NULL,
-  reference_ppt_filename = NULL
+  sampling_frame = NULL
 )}
     \if{html}{\out{</div>}}
   }
@@ -118,8 +115,6 @@ The protocol's \code{framework} defaults to an \code{\link{RHAFramework}}
       \item{\code{country_name}}{Character. Country where the assessment takes place.}
       \item{\code{month_year}}{Character. Month and year of data collection.}
       \item{\code{sampling_frame}}{Optional data frame for the sampling frame.}
-      \item{\code{reference_doc_filename}}{Optional document template filename/path.}
-      \item{\code{reference_ppt_filename}}{Optional PowerPoint template filename/path.}
     }
     \if{html}{\out{</div>}}
   }
